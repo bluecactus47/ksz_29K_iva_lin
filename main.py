@@ -13,14 +13,14 @@ class Game:
         self.lives = 3
         self.score = 0
         
-        self.background_image = pygame.image.load("gamefiles/images/Dojo.background.jpeg")
+        self.background_image = pygame.image.load("gamefiles/images/dojo_background.jpeg").convert()
         self.background_image = pygame.transform.scale(self.background_image, (self.screen_width, self.screen_height))
         
-class Ingredient(pygame.sprite.Sprite):
+class ingredient(pygame.sprite.Sprite):
     def __init__(self):
         super().__init__()
 
-class Pufferfish(pygame.sprite.Sprite):
+class pufferfish(pygame.sprite.Sprite):
     def __init__(self):
         super().__init__()
 
@@ -28,7 +28,7 @@ class Pufferfish(pygame.sprite.Sprite):
 # Funktionsdefinitionen
 
 def draw_game():
-
+    game.screen.blit(game.background_image, (0, 0))
 
 def set_mode(modus):
     pass
@@ -38,8 +38,8 @@ def set_mode(modus):
 
 game = Game()
 
-fruit_sprites = pygame.sprite.Group()
-bomb_sprites = pygame.sprite.Group()
+ingredient_sprites = pygame.sprite.Group()
+pufferfish_sprites = pygame.sprite.Group()
 
 # Spielschleife
 
